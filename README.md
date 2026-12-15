@@ -1,0 +1,3 @@
+This project models three core U.S. macro series at quarterly frequency: the federal funds rate, the unemployment rate and GDP-deflator inflation. It starts with univariate AR benchmarks, using BIC and PACF to choose lags and testing them out of sample over 2010–2024. It then estimates a recursive VAR(4) to study impulse responses, forecast error variance decomposition and Granger predictability. It does this first on Stock & Watson's 1960–2000 sample, then on data through 2025.
+
+Key finding: the 1960–2000 system shows a textbook transmission mechanism. In the extended sample, each variable becomes more self-driven, and unemployment largely stops predicting both the policy rate and inflation. This is consistent with a flatter Phillips curve.
